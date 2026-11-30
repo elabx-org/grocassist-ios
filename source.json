@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.7",
-          "buildVersion": "7",
-          "date": "2026-11-30T20:15:02Z",
-          "localizedDescription": "The order page now shows what the assistant is doing as it works (connecting to Tesco, adding items), so a quiet stretch no longer looks stuck. The week page keeps the order's status current, and both refresh when you come back to the app.",
-          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.7/Grocassist.ipa",
-          "size": 1205675,
+          "version": "1.0.8",
+          "buildVersion": "8",
+          "date": "2026-11-30T20:46:11Z",
+          "localizedDescription": "Change an order after checkout: Buy it on a left-out line, We have it on one still to do, or Change (how many) and Take it out on one already in the basket. Then Update the Tesco basket: the assistant makes the changes, only ever taking out what the app put in, and checks the basket again.",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.8/Grocassist.ipa",
+          "size": 1234053,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.7",
-      "versionDate": "2026-11-30T20:15:02Z",
-      "versionDescription": "The order page now shows what the assistant is doing as it works (connecting to Tesco, adding items), so a quiet stretch no longer looks stuck. The week page keeps the order's status current, and both refresh when you come back to the app.",
-      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.7/Grocassist.ipa",
-      "size": 1205675
+      "version": "1.0.8",
+      "versionDate": "2026-11-30T20:46:11Z",
+      "versionDescription": "Change an order after checkout: Buy it on a left-out line, We have it on one still to do, or Change (how many) and Take it out on one already in the basket. Then Update the Tesco basket: the assistant makes the changes, only ever taking out what the app put in, and checks the basket again.",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.8/Grocassist.ipa",
+      "size": 1234053
     }
   ],
   "news": []
