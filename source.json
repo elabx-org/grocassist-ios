@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.6",
-          "buildVersion": "6",
-          "date": "2026-11-30T20:10:02Z",
-          "localizedDescription": "Fix: changing portions on a recipe now works (the request was going to the wrong address). The order page now says why the assistant stopped, such as Tesco wanting you to sign in again.",
-          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.6/Grocassist.ipa",
-          "size": 1178862,
+          "version": "1.0.7",
+          "buildVersion": "7",
+          "date": "2026-11-30T20:15:02Z",
+          "localizedDescription": "The order page now shows what the assistant is doing as it works (connecting to Tesco, adding items), so a quiet stretch no longer looks stuck. The week page keeps the order's status current, and both refresh when you come back to the app.",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.7/Grocassist.ipa",
+          "size": 1205675,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.6",
-      "versionDate": "2026-11-30T20:10:02Z",
-      "versionDescription": "Fix: changing portions on a recipe now works (the request was going to the wrong address). The order page now says why the assistant stopped, such as Tesco wanting you to sign in again.",
-      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.6/Grocassist.ipa",
-      "size": 1178862
+      "version": "1.0.7",
+      "versionDate": "2026-11-30T20:15:02Z",
+      "versionDescription": "The order page now shows what the assistant is doing as it works (connecting to Tesco, adding items), so a quiet stretch no longer looks stuck. The week page keeps the order's status current, and both refresh when you come back to the app.",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.7/Grocassist.ipa",
+      "size": 1205675
     }
   ],
   "news": []
