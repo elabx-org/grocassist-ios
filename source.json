@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.0",
-          "buildVersion": "1",
-          "date": "2026-11-30T15:32:48Z",
-          "localizedDescription": "First Grocassist iOS app: Home, This week, Recipes and the card scanner (hold to scan, checked on the phone before anything is sent).",
-          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.0/Grocassist.ipa",
-          "size": 712874,
+          "version": "1.0.2",
+          "buildVersion": "2",
+          "date": "2026-11-30T17:41:05Z",
+          "localizedDescription": "Edit a recipe and check it against our card (new photos, tick what to change). Ingredients from other shops (e.g. Amazon): tap an ingredient to set it; they're left out of the Tesco basket and listed for the week. Recipes say which ingredients have no product and can look for them. Home: tell the app you've signed in to Tesco.",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.2/Grocassist.ipa",
+          "size": 1032946,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.0",
-      "versionDate": "2026-11-30T15:32:48Z",
-      "versionDescription": "First Grocassist iOS app: Home, This week, Recipes and the card scanner (hold to scan, checked on the phone before anything is sent).",
-      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.0/Grocassist.ipa",
-      "size": 712874
+      "version": "1.0.2",
+      "versionDate": "2026-11-30T17:41:05Z",
+      "versionDescription": "Edit a recipe and check it against our card (new photos, tick what to change). Ingredients from other shops (e.g. Amazon): tap an ingredient to set it; they're left out of the Tesco basket and listed for the week. Recipes say which ingredients have no product and can look for them. Home: tell the app you've signed in to Tesco.",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.2/Grocassist.ipa",
+      "size": 1032946
     }
   ],
   "news": []
