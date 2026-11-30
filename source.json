@@ -1,0 +1,43 @@
+{
+  "name": "Grocassist",
+  "identifier": "org.elabx.grocassist.source",
+  "subtitle": "Household grocery assistant",
+  "sourceURL": "https://raw.githubusercontent.com/elabx-org/grocassist-ios/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/elabx-org/grocassist-ios/main/icon.png",
+  "website": "https://github.com/elabx-org/grocassist-ios",
+  "tintColor": "#1E5B40",
+  "apps": [
+    {
+      "name": "Grocassist",
+      "bundleIdentifier": "org.elabx.grocassist",
+      "developerName": "elabx",
+      "subtitle": "Recipes, the week's plan and the shop",
+      "localizedDescription": "Native app for a self-hosted Grocassist server: scan recipe cards (checked on the phone before anything is sent), plan the week, and see the weekend's delivery slots. Asks for your server's address on first launch; nothing is built in.",
+      "iconURL": "https://raw.githubusercontent.com/elabx-org/grocassist-ios/main/icon.png",
+      "tintColor": "#1E5B40",
+      "category": "lifestyle",
+      "screenshotURLs": [],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-11-30T15:32:48Z",
+          "localizedDescription": "First Grocassist iOS app: Home, This week, Recipes and the card scanner (hold to scan, checked on the phone before anything is sent).",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.0/Grocassist.ipa",
+          "size": 712874,
+          "minOSVersion": "26.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-11-30T15:32:48Z",
+      "versionDescription": "First Grocassist iOS app: Home, This week, Recipes and the card scanner (hold to scan, checked on the phone before anything is sent).",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.0/Grocassist.ipa",
+      "size": 712874
+    }
+  ],
+  "news": []
+}
