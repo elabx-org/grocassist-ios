@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.3",
-          "buildVersion": "3",
-          "date": "2026-11-30T17:43:38Z",
-          "localizedDescription": "Recipes show what the assistant picked for ingredients we haven't bought before, and why (e.g. Tesco's red onions now sold singly). The I've signed in button on Home is easier to read.",
-          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.3/Grocassist.ipa",
-          "size": 1036704,
+          "version": "1.0.4",
+          "buildVersion": "4",
+          "date": "2026-11-30T18:22:03Z",
+          "localizedDescription": "Scan cards now uses Apple's document camera (sharper, takes each card on its own): scan fronts and backs in any order, then Save. Our card is at the top of every recipe: Front/Back switch, swipe to turn over, pinch or double-tap to zoom. Adding a photo of the card fills in what the recipe lacks (e.g. the method from the back) and keeps the photo as the side it really shows.",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.4/Grocassist.ipa",
+          "size": 956977,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.3",
-      "versionDate": "2026-11-30T17:43:38Z",
-      "versionDescription": "Recipes show what the assistant picked for ingredients we haven't bought before, and why (e.g. Tesco's red onions now sold singly). The I've signed in button on Home is easier to read.",
-      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.3/Grocassist.ipa",
-      "size": 1036704
+      "version": "1.0.4",
+      "versionDate": "2026-11-30T18:22:03Z",
+      "versionDescription": "Scan cards now uses Apple's document camera (sharper, takes each card on its own): scan fronts and backs in any order, then Save. Our card is at the top of every recipe: Front/Back switch, swipe to turn over, pinch or double-tap to zoom. Adding a photo of the card fills in what the recipe lacks (e.g. the method from the back) and keeps the photo as the side it really shows.",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.4/Grocassist.ipa",
+      "size": 956977
     }
   ],
   "news": []
