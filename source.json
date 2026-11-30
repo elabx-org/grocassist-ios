@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.9",
-          "buildVersion": "9",
-          "date": "2026-11-30T20:52:57Z",
-          "localizedDescription": "Product photos on the order page and on the week's shopping list. On narrow screens the order line's status now sits under the name, so names aren't cut off.",
-          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.9/Grocassist.ipa",
-          "size": 1240706,
+          "version": "1.0.10",
+          "buildVersion": "10",
+          "date": "2026-11-30T21:05:14Z",
+          "localizedDescription": "Why this? on every order line: what each dinner needs, why that product was picked (bought before, matched by the app, swapped by the assistant), what the assistant decided, what's at home, other products we link to it, and what went in the basket.",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.10/Grocassist.ipa",
+          "size": 1298604,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.9",
-      "versionDate": "2026-11-30T20:52:57Z",
-      "versionDescription": "Product photos on the order page and on the week's shopping list. On narrow screens the order line's status now sits under the name, so names aren't cut off.",
-      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.9/Grocassist.ipa",
-      "size": 1240706
+      "version": "1.0.10",
+      "versionDate": "2026-11-30T21:05:14Z",
+      "versionDescription": "Why this? on every order line: what each dinner needs, why that product was picked (bought before, matched by the app, swapped by the assistant), what the assistant decided, what's at home, other products we link to it, and what went in the basket.",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.10/Grocassist.ipa",
+      "size": 1298604
     }
   ],
   "news": []
