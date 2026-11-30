@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.5",
-          "buildVersion": "5",
-          "date": "2026-11-30T18:46:37Z",
-          "localizedDescription": "Plan the week by days: say how many dinners and each recipe takes the next free day; move or take one off. Swipe to pick dinners (right adds, left skips, Undo). Say what you have or want bought on each list line. Fill the Tesco basket: a live order the assistant fills and checks against the basket before giving you the Tesco link; cancel takes the app's items back out and never changes the pantry.",
-          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.5/Grocassist.ipa",
-          "size": 1177899,
+          "version": "1.0.6",
+          "buildVersion": "6",
+          "date": "2026-11-30T20:10:02Z",
+          "localizedDescription": "Fix: changing portions on a recipe now works (the request was going to the wrong address). The order page now says why the assistant stopped, such as Tesco wanting you to sign in again.",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.6/Grocassist.ipa",
+          "size": 1178862,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.5",
-      "versionDate": "2026-11-30T18:46:37Z",
-      "versionDescription": "Plan the week by days: say how many dinners and each recipe takes the next free day; move or take one off. Swipe to pick dinners (right adds, left skips, Undo). Say what you have or want bought on each list line. Fill the Tesco basket: a live order the assistant fills and checks against the basket before giving you the Tesco link; cancel takes the app's items back out and never changes the pantry.",
-      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.5/Grocassist.ipa",
-      "size": 1177899
+      "version": "1.0.6",
+      "versionDate": "2026-11-30T20:10:02Z",
+      "versionDescription": "Fix: changing portions on a recipe now works (the request was going to the wrong address). The order page now says why the assistant stopped, such as Tesco wanting you to sign in again.",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.6/Grocassist.ipa",
+      "size": 1178862
     }
   ],
   "news": []
