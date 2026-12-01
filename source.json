@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.10",
-          "buildVersion": "10",
-          "date": "2026-11-30T21:05:14Z",
-          "localizedDescription": "Why this? on every order line: what each dinner needs, why that product was picked (bought before, matched by the app, swapped by the assistant), what the assistant decided, what's at home, other products we link to it, and what went in the basket.",
-          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.10/Grocassist.ipa",
-          "size": 1298604,
+          "version": "1.0.11",
+          "buildVersion": "11",
+          "date": "2026-12-01T00:34:29Z",
+          "localizedDescription": "Grocassist 1.0.11",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.11/Grocassist.ipa",
+          "size": 1349181,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.10",
-      "versionDate": "2026-11-30T21:05:14Z",
-      "versionDescription": "Why this? on every order line: what each dinner needs, why that product was picked (bought before, matched by the app, swapped by the assistant), what the assistant decided, what's at home, other products we link to it, and what went in the basket.",
-      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.10/Grocassist.ipa",
-      "size": 1298604
+      "version": "1.0.11",
+      "versionDate": "2026-12-01T00:34:29Z",
+      "versionDescription": "Grocassist 1.0.11",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.11/Grocassist.ipa",
+      "size": 1349181
     }
   ],
   "news": []
