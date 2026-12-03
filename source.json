@@ -19,12 +19,12 @@
       "screenshotURLs": [],
       "versions": [
         {
-          "version": "1.0.12",
-          "buildVersion": "12",
-          "date": "2026-12-03T16:54:43Z",
-          "localizedDescription": "Grocassist 1.0.12",
-          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.12/Grocassist.ipa",
-          "size": 1365465,
+          "version": "1.0.13",
+          "buildVersion": "13",
+          "date": "2026-12-03T17:58:26Z",
+          "localizedDescription": "Grocassist 1.0.13",
+          "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.13/Grocassist.ipa",
+          "size": 1406854,
           "minOSVersion": "26.0"
         }
       ],
@@ -32,11 +32,11 @@
         "entitlements": [],
         "privacy": {}
       },
-      "version": "1.0.12",
-      "versionDate": "2026-12-03T16:54:43Z",
-      "versionDescription": "Grocassist 1.0.12",
-      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.12/Grocassist.ipa",
-      "size": 1365465
+      "version": "1.0.13",
+      "versionDate": "2026-12-03T17:58:26Z",
+      "versionDescription": "Grocassist 1.0.13",
+      "downloadURL": "https://github.com/elabx-org/grocassist-ios/releases/download/v1.0.13/Grocassist.ipa",
+      "size": 1406854
     }
   ],
   "news": []
